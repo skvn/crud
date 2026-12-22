@@ -40,42 +40,14 @@ class ServiceProvider extends LServiceProvider
         $this->registerHelpers();
         $this->registerControls();
 
-        // Register dependency packages
-        $this->app->register('Intervention\Image\ImageServiceProvider');
 
         // Register dependancy aliases
         $loader = \Illuminate\Foundation\AliasLoader::getInstance();
         $loader->alias('Crud', Facades\Crud::class);
         $loader->alias('Cms', Facades\Cms::class);
-        $loader->alias('Image', \Intervention\Image\Facades\Image::class);
 
-
-
-//        $this->app->singleton('CmsHelper',function()
-//        {
-//            return new \Skvn\Crud\Helper\CmsHelper(\Auth::user());
-//        });
-//
-//        $this->app->singleton('CrudHelper',function()
-//        {
-//            return new \Skvn\Crud\Helper\CrudHelper($this->app);
-//        });
-        //$this->app->bind('Crud', \Skvn\Crud\Facades\Crud :: class);
-
-        //$this->registerMakeTreeGenerator();
     }
 
-    /**
-     * Register the crud:make_tree generator.
-     */
-//    private function registerMakeTreeGenerator()
-//    {
-//        $this->app->singleton('command.skvn.crud.tree', function ($app) {
-//            return $app['Skvn\Crud\Commands\CrudTreeCommand'];
-//        });
-//
-//        $this->commands('command.skvn.crud.tree');
-//    }
     protected function registerCommands()
     {
     }

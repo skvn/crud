@@ -15,7 +15,6 @@
     "require": {
             "php": ">=7.0.0",
 	        "rcrowe/twigbridge": "dev-master",
-            "intervention/image": "^3",
             "mk-j/php_xlsxwriter": "dev-master"
 	},
 
